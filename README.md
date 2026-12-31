@@ -1,6 +1,3 @@
-cd C:\Users\Varsha\local-event-radar
-
-@'
 # Local Event Radar
 
 A full-stack MERN (MongoDB, Express, React, Node.js) web application for discovering, posting, and managing local community events with reliable capacity enforcement.
@@ -91,11 +88,11 @@ MongoDB running locally (mongodb://127.0.0.1:27017) or a MongoDB Atlas URI
 VS Code (with Code0 extension installed for assessment context)
 
 1. Clone the Repository
-bash
+
 git clone https://github.com/YOUR_USERNAME/local-event-radar.git
 cd local-event-radar
 2. Backend Setup
-bash
+
 cd server
 npm install
 Create .env in server/ (copy from .env.example):
@@ -112,7 +109,6 @@ Backend runs at: http://localhost:5000
 3. Frontend Setup
 Open a second terminal:
 
-bash
 cd client
 npm install
 npm run dev
@@ -215,29 +211,5 @@ Final outcome: Both error types correctly distinguished and handled by backend.
 Author
 Varsha
 Technical Assessment Submission - Frigga Cloud Labs
-Date: January 2027
-'@ | Set-Content -Path README.md -Encoding UTF8
 
-Write-Host "README.md created successfully!"
 
-text
-
----
-
-### Then do the final Git push in one block
-
-```powershell
-cd C:\Users\Varsha\local-event-radar
-
-# Make sure .env is not tracked
-git rm --cached server\.env -f 2>$null
-
-# Stage everything
-git add .
-
-# Single commit
-git commit -m "Complete Local Event Radar MERN assessment: backend, frontend, screenshots, README, Code0 notes"
-
-# Set branch and push (replace YOUR_USERNAME and repo URL if needed)
-git branch -M main
-git push -u origin main
